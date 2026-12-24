@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="warcompat"
+version="${mod_version}"
+displayName="Iron Tide: War Against Huskweft"
+authors="LUSOplays"
+description='''Compatibility mod for Iron Tide and Huskweft on Minecraft 1.20.1 Forge.'''
+
+[[dependencies.warcompat]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.17,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.warcompat]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.warcompat]]
+modId="huskweft"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.warcompat]]
+modId="irontide"
+mandatory=true
+versionRange="[1.0.0,)"
+ordering="AFTER"
+side="BOTH"
